@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Xavier Liu
+# 👋 Hi, I'm Xavier 
 
 🎓 AI专业大三学生 | 正在系统学习 Python 和机器学习
 
